@@ -14,12 +14,12 @@ x install dart-sass
 
 ## Code insight
 
-Total: **94,284** lines of code across **643** files in the top 5 languages.
+Total: **94,489** lines of code across **644** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Dart | 60,214 | 13,528 | 9,849 | 447 |
-| TypeScript | 33,708 | 4,097 | 6,597 | 171 |
+| Dart | 60,235 | 13,529 | 9,850 | 447 |
+| TypeScript | 33,892 | 4,136 | 6,633 | 172 |
 | Json | 147 | 0 | 0 | 6 |
 | Yaml | 125 | 10 | 14 | 10 |
 | JavaScript | 76 | 27 | 20 | 9 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.108.2` (2026-11-11)
-- **Last commit**: 2026-11-20
+- **Last commit**: 2026-11-30
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 4,239 · **Forks**: 437 · **Open issues**: 1,246 · **Contributors**: 70
+- **Stars**: 4,240 · **Forks**: 438 · **Open issues**: 1,246 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 337 · **Merged PRs**: 1481 · **Open PRs**: 19 · **Closed issues**: 1184 · **Open issues**: 62 · **Commits**: 2903
+- **Releases**: 337 · **Merged PRs**: 1482 · **Open PRs**: 18 · **Closed issues**: 1184 · **Open issues**: 62 · **Commits**: 2904
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 10 | 10 | 0 | 1 | 5 |
-| last60d | 2026-10-01 | 8 | 26 | 13 | 5 | 2 | 27 |
-| 90d | 2026-09-01 | 12 | 43 | 14 | 9 | 3 | 45 |
-| last180d | 2026-06-03 | 21 | 93 | 14 | 18 | 3 | 107 |
-| 360d | 2025-12-05 | 32 | 143 | 15 | 31 | 6 | 138 |
-| last720d | 2024-12-10 | 59 | 276 | 15 | 103 | 11 | 304 |
+| 30d | 2026-11-01 | 3 | 11 | 9 | 0 | 1 | 6 |
+| last60d | 2026-10-02 | 8 | 27 | 12 | 5 | 2 | 28 |
+| 90d | 2026-09-02 | 12 | 43 | 13 | 6 | 3 | 46 |
+| last180d | 2026-06-04 | 21 | 94 | 13 | 18 | 3 | 108 |
+| 360d | 2025-12-06 | 32 | 144 | 14 | 31 | 6 | 139 |
+| last720d | 2024-12-11 | 59 | 276 | 14 | 101 | 11 | 305 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for dart-sass lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:34:29Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:18:27Z._
