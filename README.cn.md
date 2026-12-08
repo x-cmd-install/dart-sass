@@ -43,27 +43,27 @@ x install dart-sass
 ## 发布
 
 - **最新版本**: `1.108.2` (2026-11-11)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 4,243 · **Fork**: 448 · **开放 issue**: 1,246 · **贡献者**: 70
+- **Star**: 4,242 · **Fork**: 449 · **开放 issue**: 1,246 · **贡献者**: 70
 
 ## 累计统计
 
-- **发布数**: 337 · **已合并 PR**: 1482 · **开放 PR**: 18 · **已关闭 issue**: 1184 · **开放 issue**: 62 · **提交数**: 2904
+- **发布数**: 337 · **已合并 PR**: 1483 · **开放 PR**: 17 · **已关闭 issue**: 1185 · **开放 issue**: 61 · **提交数**: 2905
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 6 | 9 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 8 | 26 | 12 | 5 | 2 | 0 |
-| 90d | 2026-09-07 | 11 | 41 | 13 | 6 | 3 | 0 |
-| last180d | 2026-06-09 | 21 | 94 | 13 | 17 | 3 | 0 |
-| 360d | 2025-12-11 | 29 | 139 | 14 | 29 | 6 | 0 |
-| last720d | 2024-12-16 | 58 | 274 | 14 | 98 | 11 | 296 |
+| 30d | 2026-11-08 | 1 | 6 | 8 | 0 | 0 | 3 |
+| last60d | 2026-10-09 | 8 | 27 | 11 | 6 | 1 | 29 |
+| 90d | 2026-09-09 | 11 | 38 | 12 | 7 | 2 | 39 |
+| last180d | 2026-06-11 | 21 | 92 | 12 | 18 | 2 | 107 |
+| 360d | 2025-12-13 | 28 | 139 | 13 | 29 | 5 | 139 |
+| last720d | 2024-12-18 | 58 | 275 | 13 | 99 | 10 | 297 |
 
 ## Release 资产
 
@@ -86,19 +86,6 @@ x install dart-sass
 | [dart-sass-1.108.2-windows-arm64.zip](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-windows-arm64.zip) | 4.5 MiB | `native/win/arm64` |
 | [dart-sass-1.108.2-windows-x64.zip](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-windows-x64.zip) | 4.6 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/dart-sass) 上共有 **43** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**28** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.108.1` | ⚠️ outdated |
-| Debian 14 | `1.108.1` | ⚠️ outdated |
-| Arch | `1.108.2` | ✅ latest |
-| Homebrew | `1.108.2` | ✅ latest |
-| Nix unstable | `1.108.2` | ✅ latest |
-| Alpine edge | `1.97.3` | ⚠️ outdated |
-
 ## 改进这些数据
 
 dart-sass 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dart-sass` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +95,4 @@ dart-sass 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:58:28Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T13:32:25Z._
