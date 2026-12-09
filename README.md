@@ -14,11 +14,11 @@ x install dart-sass
 
 ## Code insight
 
-Total: **94,489** lines of code across **644** files in the top 5 languages.
+Total: **94,743** lines of code across **644** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Dart | 60,235 | 13,529 | 9,850 | 447 |
+| Dart | 60,489 | 13,562 | 9,857 | 447 |
 | TypeScript | 33,892 | 4,136 | 6,633 | 172 |
 | Json | 147 | 0 | 0 | 6 |
 | Yaml | 125 | 10 | 14 | 10 |
@@ -42,49 +42,49 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `1.108.2` (2026-11-11)
-- **Last commit**: 2026-12-07
+- **Latest**: `1.109.0` (2026-12-08)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 4,242 · **Forks**: 449 · **Open issues**: 1,246 · **Contributors**: 70
+- **Stars**: 4,243 · **Forks**: 449 · **Open issues**: 1,246 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 337 · **Merged PRs**: 1483 · **Open PRs**: 17 · **Closed issues**: 1185 · **Open issues**: 61 · **Commits**: 2905
+- **Releases**: 338 · **Merged PRs**: 1484 · **Open PRs**: 16 · **Closed issues**: 1185 · **Open issues**: 61 · **Commits**: 2906
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 6 | 8 | 0 | 0 | 3 |
-| last60d | 2026-10-09 | 8 | 27 | 11 | 6 | 1 | 29 |
-| 90d | 2026-09-09 | 11 | 38 | 12 | 7 | 2 | 39 |
-| last180d | 2026-06-11 | 21 | 92 | 12 | 18 | 2 | 107 |
-| 360d | 2025-12-13 | 28 | 139 | 13 | 29 | 5 | 139 |
-| last720d | 2024-12-18 | 58 | 275 | 13 | 99 | 10 | 297 |
+| 30d | 2026-11-09 | 2 | 7 | 7 | 0 | 0 | 4 |
+| last60d | 2026-10-10 | 9 | 28 | 10 | 6 | 1 | 30 |
+| 90d | 2026-09-10 | 12 | 38 | 11 | 7 | 2 | 40 |
+| last180d | 2026-06-12 | 21 | 93 | 11 | 18 | 2 | 108 |
+| 360d | 2025-12-14 | 29 | 140 | 12 | 29 | 5 | 140 |
+| last720d | 2024-12-19 | 59 | 274 | 12 | 99 | 10 | 298 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [dart-sass-1.108.2-android-arm.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-android-arm.tar.gz) | 4.0 MiB | `native/linux/arm` |
-| [dart-sass-1.108.2-android-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-android-arm64.tar.gz) | 4.2 MiB | `native/linux/arm64` |
-| [dart-sass-1.108.2-android-riscv64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-android-riscv64.tar.gz) | 4.7 MiB | `native/linux/riscv64` |
-| [dart-sass-1.108.2-android-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-android-x64.tar.gz) | 4.3 MiB | `native/unknown` |
-| [dart-sass-1.108.2-linux-arm-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-arm-musl.tar.gz) | 4.0 MiB | `native/linux/arm/musl` |
-| [dart-sass-1.108.2-linux-arm.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-arm.tar.gz) | 4.0 MiB | `native/linux/arm` |
-| [dart-sass-1.108.2-linux-arm64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-arm64-musl.tar.gz) | 4.2 MiB | `native/linux/arm64/musl` |
-| [dart-sass-1.108.2-linux-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-arm64.tar.gz) | 4.1 MiB | `native/linux/arm64` |
-| [dart-sass-1.108.2-linux-riscv64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-riscv64-musl.tar.gz) | 4.9 MiB | `native/linux/riscv64/musl` |
-| [dart-sass-1.108.2-linux-riscv64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-riscv64.tar.gz) | 4.7 MiB | `native/linux/riscv64` |
-| [dart-sass-1.108.2-linux-x64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-x64-musl.tar.gz) | 4.3 MiB | `native/unknown` |
-| [dart-sass-1.108.2-linux-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-x64.tar.gz) | 4.2 MiB | `native/unknown` |
-| [dart-sass-1.108.2-macos-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-macos-arm64.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
-| [dart-sass-1.108.2-macos-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-macos-x64.tar.gz) | 4.3 MiB | `native/darwin/x64` |
-| [dart-sass-1.108.2-windows-arm64.zip](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-windows-arm64.zip) | 4.5 MiB | `native/win/arm64` |
-| [dart-sass-1.108.2-windows-x64.zip](https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-windows-x64.zip) | 4.6 MiB | `native/win/x64` |
+| [dart-sass-1.109.0-android-arm.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-android-arm.tar.gz) | 4.1 MiB | `native/linux/arm` |
+| [dart-sass-1.109.0-android-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-android-arm64.tar.gz) | 4.2 MiB | `native/linux/arm64` |
+| [dart-sass-1.109.0-android-riscv64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-android-riscv64.tar.gz) | 4.7 MiB | `native/linux/riscv64` |
+| [dart-sass-1.109.0-android-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-android-x64.tar.gz) | 4.3 MiB | `native/unknown` |
+| [dart-sass-1.109.0-linux-arm-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-linux-arm-musl.tar.gz) | 4.0 MiB | `native/linux/arm/musl` |
+| [dart-sass-1.109.0-linux-arm.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-linux-arm.tar.gz) | 4.0 MiB | `native/linux/arm` |
+| [dart-sass-1.109.0-linux-arm64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-linux-arm64-musl.tar.gz) | 4.2 MiB | `native/linux/arm64/musl` |
+| [dart-sass-1.109.0-linux-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-linux-arm64.tar.gz) | 4.2 MiB | `native/linux/arm64` |
+| [dart-sass-1.109.0-linux-riscv64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-linux-riscv64-musl.tar.gz) | 4.9 MiB | `native/linux/riscv64/musl` |
+| [dart-sass-1.109.0-linux-riscv64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-linux-riscv64.tar.gz) | 4.7 MiB | `native/linux/riscv64` |
+| [dart-sass-1.109.0-linux-x64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-linux-x64-musl.tar.gz) | 4.3 MiB | `native/unknown` |
+| [dart-sass-1.109.0-linux-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-linux-x64.tar.gz) | 4.3 MiB | `native/unknown` |
+| [dart-sass-1.109.0-macos-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-macos-arm64.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
+| [dart-sass-1.109.0-macos-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-macos-x64.tar.gz) | 4.3 MiB | `native/darwin/x64` |
+| [dart-sass-1.109.0-windows-arm64.zip](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-windows-arm64.zip) | 4.5 MiB | `native/win/arm64` |
+| [dart-sass-1.109.0-windows-x64.zip](https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-windows-x64.zip) | 4.6 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -95,4 +95,4 @@ Install metadata for dart-sass lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:32:25Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:12:32Z._
