@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 338 · **Merged PRs**: 1488 · **Open PRs**: 17 · **Closed issues**: 1188 · **Open issues**: 58 · **Commits**: 2967
+- **Releases**: 338 · **Merged PRs**: 1488 · **Open PRs**: 18 · **Closed issues**: 1188 · **Open issues**: 58 · **Commits**: 2967
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 11 | 6 | 0 | 0 | 9 |
-| last60d | 2026-10-13 | 9 | 32 | 11 | 5 | 1 | 35 |
-| 90d | 2026-09-13 | 11 | 42 | 12 | 6 | 2 | 47 |
-| last180d | 2026-06-15 | 21 | 96 | 12 | 18 | 2 | 120 |
-| 360d | 2025-12-17 | 28 | 141 | 13 | 29 | 5 | 168 |
-| last720d | 2024-12-22 | 59 | 278 | 13 | 99 | 10 | 355 |
+| 30d | 2026-11-13 | 1 | 11 | 7 | 0 | 0 | 7 |
+| last60d | 2026-10-14 | 9 | 32 | 12 | 5 | 1 | 27 |
+| 90d | 2026-09-14 | 11 | 41 | 13 | 6 | 2 | 45 |
+| last180d | 2026-06-16 | 21 | 96 | 13 | 18 | 2 | 118 |
+| 360d | 2025-12-18 | 28 | 141 | 14 | 29 | 5 | 166 |
+| last720d | 2024-12-23 | 59 | 277 | 14 | 99 | 10 | 355 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for dart-sass lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:44:44Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:13:12Z._
