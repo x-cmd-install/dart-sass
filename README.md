@@ -14,11 +14,11 @@ x install dart-sass
 
 ## Code insight
 
-Total: **93,013** lines of code across **627** files in the top 5 languages.
+Total: **93,024** lines of code across **627** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Dart | 58,759 | 13,493 | 9,658 | 430 |
+| Dart | 58,770 | 13,493 | 9,659 | 430 |
 | TypeScript | 33,892 | 4,136 | 6,633 | 172 |
 | Json | 147 | 0 | 0 | 6 |
 | Yaml | 125 | 10 | 14 | 10 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.1.0` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 4,244 · **Forks**: 448 · **Open issues**: 1,246 · **Contributors**: 70
+- **Stars**: 4,245 · **Forks**: 449 · **Open issues**: 1,247 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 341 · **Merged PRs**: 1493 · **Open PRs**: 19 · **Closed issues**: 1189 · **Open issues**: 57 · **Commits**: 2972
+- **Releases**: 341 · **Merged PRs**: 1495 · **Open PRs**: 19 · **Closed issues**: 1189 · **Open issues**: 58 · **Commits**: 2974
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 4 | 15 | 5 | 0 | 0 | 12 |
-| last60d | 2026-10-18 | 11 | 33 | 13 | 5 | 1 | 32 |
-| 90d | 2026-09-18 | 14 | 45 | 13 | 6 | 1 | 50 |
-| last180d | 2026-06-20 | 24 | 101 | 14 | 18 | 2 | 123 |
-| 360d | 2025-12-22 | 30 | 144 | 15 | 28 | 5 | 171 |
-| last720d | 2024-12-27 | 62 | 282 | 15 | 99 | 10 | 357 |
+| 30d | 2026-11-18 | 4 | 14 | 5 | 0 | 1 | 14 |
+| last60d | 2026-10-19 | 11 | 34 | 13 | 5 | 2 | 34 |
+| 90d | 2026-09-19 | 14 | 47 | 13 | 6 | 2 | 52 |
+| last180d | 2026-06-21 | 24 | 103 | 14 | 18 | 3 | 125 |
+| 360d | 2025-12-23 | 30 | 146 | 15 | 28 | 6 | 173 |
+| last720d | 2024-12-28 | 62 | 284 | 15 | 99 | 11 | 359 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for dart-sass lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:14:23Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:29:05Z._
