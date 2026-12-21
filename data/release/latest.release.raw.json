@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4426487,
       "digest": "sha256:5e67f5107c30fedf904f633222ed51b5f05c516017b98e553264b837cb4f2ced",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-12-19T03:58:49Z",
       "updated_at": "2026-12-19T03:58:50Z",
       "browser_download_url": "https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-android-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4541465,
       "digest": "sha256:ae2fe481b90ea36e05be0bb05ab3c7e20940888d8bd57eb2e11fa6d809306bf9",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-19T03:58:49Z",
       "updated_at": "2026-12-19T03:58:50Z",
       "browser_download_url": "https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-android-x64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4420354,
       "digest": "sha256:fe9b485791e2cea9e15a16d2717809da93e61ba06e97584009199d15b815fec6",
-      "download_count": 19,
+      "download_count": 22,
       "created_at": "2026-12-19T03:58:50Z",
       "updated_at": "2026-12-19T03:58:51Z",
       "browser_download_url": "https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-arm64-musl.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 4349450,
       "digest": "sha256:581039e6399c864c95e94c13e479a8e671efd9e4b8d1f8cf5847dc0551e1db95",
-      "download_count": 103,
+      "download_count": 145,
       "created_at": "2026-12-19T03:58:50Z",
       "updated_at": "2026-12-19T03:58:51Z",
       "browser_download_url": "https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-arm64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 4498633,
       "digest": "sha256:5185153a571d76484b3773f9e27bd23e3c253d77d17035bd9330fba0850c704a",
-      "download_count": 83,
+      "download_count": 109,
       "created_at": "2026-12-19T03:58:51Z",
       "updated_at": "2026-12-19T03:58:52Z",
       "browser_download_url": "https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-x64-musl.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 4450880,
       "digest": "sha256:6e9b1ab103672d78b90bcd5e3bf7cf3c30ba8cc934764a6d0d50d4fc446432d3",
-      "download_count": 1077,
+      "download_count": 1888,
       "created_at": "2026-12-19T03:58:52Z",
       "updated_at": "2026-12-19T03:58:52Z",
       "browser_download_url": "https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-x64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 4273501,
       "digest": "sha256:2ee65981decc251dad727649b5b983b7927fba96937188d9dda04653ad7c848d",
-      "download_count": 108,
+      "download_count": 133,
       "created_at": "2026-12-19T03:58:51Z",
       "updated_at": "2026-12-19T03:58:52Z",
       "browser_download_url": "https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-macos-arm64.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 4482570,
       "digest": "sha256:423e4f5017e533aff1c2bcd3264a72b340c5d6f39c587b6f9516ee08076d0083",
-      "download_count": 19,
+      "download_count": 27,
       "created_at": "2026-12-19T03:58:52Z",
       "updated_at": "2026-12-19T03:58:53Z",
       "browser_download_url": "https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-macos-x64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 4671524,
       "digest": "sha256:4bf52dc9fd99bc2e7e9c6abf9a559ae3b87cd5323c111a29398f902fe0e0341c",
-      "download_count": 45,
+      "download_count": 49,
       "created_at": "2026-12-19T03:58:52Z",
       "updated_at": "2026-12-19T03:58:53Z",
       "browser_download_url": "https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-windows-arm64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 4836771,
       "digest": "sha256:a6908030b8b1ffc02108446fe0886c8e166a1b2a89e39436caad9019fedfb272",
-      "download_count": 224,
+      "download_count": 309,
       "created_at": "2026-12-19T03:58:52Z",
       "updated_at": "2026-12-19T03:58:53Z",
       "browser_download_url": "https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-windows-x64.zip"
