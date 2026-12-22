@@ -14,11 +14,11 @@ x install dart-sass
 
 ## 代码洞察
 
-合计: **93,012** 行代码（覆盖前 5 种语言、共 **627** 个文件）。
+合计: **93,010** 行代码（覆盖前 5 种语言、共 **627** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Dart | 58,758 | 13,487 | 9,658 | 430 |
+| Dart | 58,756 | 13,488 | 9,658 | 430 |
 | TypeScript | 33,892 | 4,136 | 6,633 | 172 |
 | Json | 147 | 0 | 0 | 6 |
 | Yaml | 125 | 10 | 14 | 10 |
@@ -42,8 +42,8 @@ x install dart-sass
 
 ## 发布
 
-- **最新版本**: `2.2.0` (2026-12-19)
-- **最近提交**: 2026-12-19
+- **最新版本**: `2.3.0` (2026-12-22)
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 16 个
 
 ## 流行度
@@ -52,39 +52,39 @@ x install dart-sass
 
 ## 累计统计
 
-- **发布数**: 342 · **已合并 PR**: 1496 · **开放 PR**: 20 · **已关闭 issue**: 1189 · **开放 issue**: 57 · **提交数**: 2975
+- **发布数**: 343 · **已合并 PR**: 1497 · **开放 PR**: 19 · **已关闭 issue**: 1190 · **开放 issue**: 56 · **提交数**: 2976
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 5 | 14 | 6 | 0 | 0 | 13 |
-| last60d | 2026-10-22 | 10 | 31 | 14 | 2 | 0 | 30 |
-| 90d | 2026-09-22 | 15 | 46 | 14 | 6 | 1 | 50 |
-| last180d | 2026-06-24 | 25 | 102 | 15 | 17 | 2 | 124 |
-| 360d | 2025-12-26 | 31 | 147 | 15 | 28 | 4 | 174 |
-| last720d | 2024-12-31 | 63 | 284 | 16 | 99 | 10 | 359 |
+| 30d | 2026-11-22 | 6 | 15 | 7 | 0 | 0 | 14 |
+| last60d | 2026-10-23 | 11 | 31 | 13 | 1 | 0 | 31 |
+| 90d | 2026-09-23 | 15 | 46 | 13 | 6 | 1 | 51 |
+| last180d | 2026-06-25 | 26 | 102 | 14 | 17 | 2 | 125 |
+| 360d | 2025-12-27 | 32 | 148 | 14 | 29 | 3 | 175 |
+| last720d | 2025-01-01 | 64 | 285 | 15 | 100 | 9 | 360 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [dart-sass-2.2.0-android-arm.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-android-arm.tar.gz) | 4.0 MiB | `native/linux/arm` |
-| [dart-sass-2.2.0-android-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-android-arm64.tar.gz) | 4.2 MiB | `native/linux/arm64` |
-| [dart-sass-2.2.0-android-riscv64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-android-riscv64.tar.gz) | 4.7 MiB | `native/linux/riscv64` |
-| [dart-sass-2.2.0-android-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-android-x64.tar.gz) | 4.3 MiB | `native/unknown` |
-| [dart-sass-2.2.0-linux-arm-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-arm-musl.tar.gz) | 4.0 MiB | `native/linux/arm/musl` |
-| [dart-sass-2.2.0-linux-arm.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-arm.tar.gz) | 4.0 MiB | `native/linux/arm` |
-| [dart-sass-2.2.0-linux-arm64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-arm64-musl.tar.gz) | 4.2 MiB | `native/linux/arm64/musl` |
-| [dart-sass-2.2.0-linux-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-arm64.tar.gz) | 4.1 MiB | `native/linux/arm64` |
-| [dart-sass-2.2.0-linux-riscv64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-riscv64-musl.tar.gz) | 4.8 MiB | `native/linux/riscv64/musl` |
-| [dart-sass-2.2.0-linux-riscv64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-riscv64.tar.gz) | 4.6 MiB | `native/linux/riscv64` |
-| [dart-sass-2.2.0-linux-x64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-x64-musl.tar.gz) | 4.3 MiB | `native/unknown` |
-| [dart-sass-2.2.0-linux-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-linux-x64.tar.gz) | 4.2 MiB | `native/unknown` |
-| [dart-sass-2.2.0-macos-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-macos-arm64.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
-| [dart-sass-2.2.0-macos-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-macos-x64.tar.gz) | 4.3 MiB | `native/darwin/x64` |
-| [dart-sass-2.2.0-windows-arm64.zip](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-windows-arm64.zip) | 4.5 MiB | `native/win/arm64` |
-| [dart-sass-2.2.0-windows-x64.zip](https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-windows-x64.zip) | 4.6 MiB | `native/win/x64` |
+| [dart-sass-2.3.0-android-arm.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-android-arm.tar.gz) | 4.0 MiB | `native/linux/arm` |
+| [dart-sass-2.3.0-android-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-android-arm64.tar.gz) | 4.2 MiB | `native/linux/arm64` |
+| [dart-sass-2.3.0-android-riscv64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-android-riscv64.tar.gz) | 4.7 MiB | `native/linux/riscv64` |
+| [dart-sass-2.3.0-android-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-android-x64.tar.gz) | 4.3 MiB | `native/unknown` |
+| [dart-sass-2.3.0-linux-arm-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-linux-arm-musl.tar.gz) | 4.0 MiB | `native/linux/arm/musl` |
+| [dart-sass-2.3.0-linux-arm.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-linux-arm.tar.gz) | 4.0 MiB | `native/linux/arm` |
+| [dart-sass-2.3.0-linux-arm64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-linux-arm64-musl.tar.gz) | 4.2 MiB | `native/linux/arm64/musl` |
+| [dart-sass-2.3.0-linux-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-linux-arm64.tar.gz) | 4.1 MiB | `native/linux/arm64` |
+| [dart-sass-2.3.0-linux-riscv64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-linux-riscv64-musl.tar.gz) | 4.8 MiB | `native/linux/riscv64/musl` |
+| [dart-sass-2.3.0-linux-riscv64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-linux-riscv64.tar.gz) | 4.6 MiB | `native/linux/riscv64` |
+| [dart-sass-2.3.0-linux-x64-musl.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-linux-x64-musl.tar.gz) | 4.3 MiB | `native/unknown` |
+| [dart-sass-2.3.0-linux-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-linux-x64.tar.gz) | 4.2 MiB | `native/unknown` |
+| [dart-sass-2.3.0-macos-arm64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-macos-arm64.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
+| [dart-sass-2.3.0-macos-x64.tar.gz](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-macos-x64.tar.gz) | 4.3 MiB | `native/darwin/x64` |
+| [dart-sass-2.3.0-windows-arm64.zip](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-windows-arm64.zip) | 4.5 MiB | `native/win/arm64` |
+| [dart-sass-2.3.0-windows-x64.zip](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-windows-x64.zip) | 4.6 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -95,4 +95,4 @@ dart-sass 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:42:25Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:47:40Z._
