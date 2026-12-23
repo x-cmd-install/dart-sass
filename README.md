@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,248 · **Forks**: 449 · **Open issues**: 1,246 · **Contributors**: 70
+- **Stars**: 4,248 · **Forks**: 450 · **Open issues**: 1,246 · **Contributors**: 70
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 6 | 15 | 7 | 0 | 0 | 14 |
-| last60d | 2026-10-23 | 11 | 31 | 13 | 1 | 0 | 31 |
-| 90d | 2026-09-23 | 15 | 46 | 13 | 6 | 1 | 51 |
-| last180d | 2026-06-25 | 26 | 102 | 14 | 17 | 2 | 125 |
-| 360d | 2025-12-27 | 32 | 148 | 14 | 29 | 3 | 175 |
-| last720d | 2025-01-01 | 64 | 285 | 15 | 100 | 9 | 360 |
+| 30d | 2026-11-23 | 6 | 14 | 7 | 0 | 0 | 14 |
+| last60d | 2026-10-24 | 11 | 31 | 13 | 1 | 0 | 31 |
+| 90d | 2026-09-24 | 15 | 45 | 13 | 6 | 1 | 51 |
+| last180d | 2026-06-26 | 26 | 101 | 14 | 17 | 2 | 125 |
+| 360d | 2025-12-28 | 32 | 148 | 14 | 29 | 3 | 175 |
+| last720d | 2025-01-02 | 64 | 285 | 15 | 99 | 9 | 360 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for dart-sass lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:47:40Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:57:25Z._
