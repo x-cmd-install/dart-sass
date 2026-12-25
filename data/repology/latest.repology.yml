@@ -1,23 +1,32 @@
-- repo: nix_stable_25_11
+- repo: homebrew
   srcname: dart-sass
   visiblename: dart-sass
-  version: 1.94.2
+  version: 2.3.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Reference implementation of Sass, written in Dart
-  maintainers:
-    - lelgenio@lelgenio.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
+- repo: kali_rolling
+  subrepo: main
   srcname: dart-sass
+  binnames:
+    - sass
+    - dart-sass
+    - node-sass
   visiblename: dart-sass
-  version: 1.87.0
-  origversion: null
+  version: 1.108.1
+  origversion: 1.108.1-2
   status: outdated
-  summary: Reference implementation of Sass, written in Dart
   maintainers:
-    - lelgenio@lelgenio.com
+    - emfox@debian.org
+  categories:
+    - web
+- repo: scoop
+  subrepo: main
+  binname: sass
+  visiblename: sass
+  version: 2.3.0
+  origversion: null
+  status: newest
   licenses:
     - MIT
 - repo: alpine_3_22
@@ -78,11 +87,11 @@
   binname: dart-sass
   visiblename: dart-sass
   version: 1.97.3
-  origversion: 1.97.3-r0
+  origversion: 1.97.3-r1
   status: outdated
   summary: The primary implementation of Sass
   maintainers:
-    - lauren@selfisekai.rocks
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: alpine_edge
@@ -105,7 +114,7 @@
   visiblename: dart-sass
   version: 1.108.2
   origversion: 1.108.2-alt1
-  status: newest
+  status: outdated
   summary: The reference implementation of Sass, written in Dart.
   maintainers:
     - aris@altlinux.org
@@ -117,9 +126,9 @@
   srcname: app-devel/dart-sass
   binname: dart-sass
   visiblename: dart-sass
-  version: 1.99.0
+  version: 2.3.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Reference implementation of Sass
   maintainers:
     - fallback-mnt-aosc@repology
@@ -129,9 +138,9 @@
   srcname: app-devel/dart-sass-js
   binname: dart-sass-js
   visiblename: dart-sass-js
-  version: 1.99.0
+  version: 2.3.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Reference implementation of Sass compiled as Node.js
   maintainers:
     - fallback-mnt-aosc@repology
@@ -142,8 +151,8 @@
   srcname: dart-sass
   binname: dart-sass
   visiblename: dart-sass
-  version: 1.108.2
-  origversion: 1.108.2-1
+  version: 2.3.0
+  origversion: 2.3.0-1
   status: newest
   summary: Sass makes CSS fun again
   licenses:
@@ -153,8 +162,8 @@
   srcname: dart-sass
   binname: dart-sass
   visiblename: dart-sass
-  version: 1.108.2
-  origversion: 1.108.2-1
+  version: 2.3.0
+  origversion: 2.3.0-1
   status: newest
   summary: Sass makes CSS fun again
   licenses:
@@ -162,9 +171,9 @@
 - repo: chocolatey
   binname: sass
   visiblename: Sass
-  version: 1.108.2
+  version: 2.2.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Sass makes CSS fun again.
 - repo: debian_14
   subrepo: forky/main
@@ -211,28 +220,18 @@
     - emfox@debian.org
   categories:
     - web
-- repo: homebrew
-  srcname: dart-sass
-  visiblename: dart-sass
-  version: 1.108.2
+- repo: freebsd
+  srcname: textproc/dart-sass
+  binname: dart-sass
+  visiblename: textproc/dart-sass
+  version: 1.109.0
   origversion: null
-  status: newest
-  summary: Reference implementation of Sass, written in Dart
-- repo: kali_rolling
-  subrepo: main
-  srcname: dart-sass
-  binnames:
-    - sass
-    - dart-sass
-    - node-sass
-  visiblename: dart-sass
-  version: 1.108.1
-  origversion: 1.108.1-2
   status: outdated
+  summary: Primary implementation of Sass, compiled to a native executable
   maintainers:
-    - emfox@debian.org
+    - patrick@crandol.com
   categories:
-    - web
+    - textproc
 - repo: macports
   srcname: www/dart-sass
   binname: dart-sass
@@ -252,9 +251,9 @@
   srcname: dart-sass
   binname: dart-sass
   visiblename: dart-sass
-  version: 1.108.2
-  origversion: 1.108.2-1
-  status: newest
+  version: 1.109.0
+  origversion: 1.109.0-1
+  status: outdated
   summary: Sass makes CSS fun again
   licenses:
     - MIT
@@ -263,8 +262,8 @@
   srcname: dart-sass
   binname: dart-sass
   visiblename: dart-sass
-  version: 1.108.2
-  origversion: 1.108.2-1
+  version: 2.3.0
+  origversion: 2.3.0-1
   status: newest
   summary: Sass makes CSS fun again
   licenses:
@@ -274,8 +273,8 @@
   srcname: dart-sass
   binname: dart-sass
   visiblename: dart-sass
-  version: 1.108.2
-  origversion: 1.108.2-1
+  version: 2.3.0
+  origversion: 2.3.0-1
   status: newest
   summary: Sass makes CSS fun again
   licenses:
@@ -302,6 +301,28 @@
     - lelgenio@lelgenio.com
   licenses:
     - MIT
+- repo: nix_stable_25_05
+  srcname: dart-sass
+  visiblename: dart-sass
+  version: 1.87.0
+  origversion: null
+  status: outdated
+  summary: Reference implementation of Sass, written in Dart
+  maintainers:
+    - lelgenio@lelgenio.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: dart-sass
+  visiblename: dart-sass
+  version: 1.94.2
+  origversion: null
+  status: outdated
+  summary: Reference implementation of Sass, written in Dart
+  maintainers:
+    - lelgenio@lelgenio.com
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: dart-sass
   visiblename: dart-sass
@@ -318,7 +339,7 @@
   visiblename: dart-sass
   version: 1.108.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Reference implementation of Sass, written in Dart
   maintainers:
     - lelgenio@lelgenio.com
@@ -329,7 +350,7 @@
   visiblename: dart-sass
   version: 1.108.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Reference implementation of Sass, written in Dart
   maintainers:
     - lelgenio@lelgenio.com
@@ -341,8 +362,8 @@
   binnames:
     - dart-sass
   visiblename: dart-sass
-  version: 1.108.2
-  origversion: 1.108.2-1mamba
+  version: 2.3.0
+  origversion: 2.3.0-1mamba
   status: newest
   summary: The primary implementation of Sass, written in Dart
   maintainers:
@@ -414,15 +435,6 @@
     - emfox@debian.org
   categories:
     - web
-- repo: scoop
-  subrepo: main
-  binname: sass
-  visiblename: sass
-  version: 1.108.2
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: slackbuilds
   srcname: development/dart-sass
   visiblename: development/dart-sass
@@ -485,8 +497,8 @@
   srcname: sass
   binname: sass
   visiblename: sass
-  version: 1.108.2
-  origversion: 1.108.2-1.fcrawhide
+  version: 2.3.0
+  origversion: 2.3.0-1.fcrawhide
   status: newest
   summary: The reference implementation of Sass, written in Dart
   licenses:
@@ -497,8 +509,8 @@
   srcname: sass
   binname: sass
   visiblename: sass
-  version: 1.108.2
-  origversion: 1.108.2-1.fcrawhide
+  version: 2.3.0
+  origversion: 2.3.0-1.fcrawhide
   status: newest
   summary: The reference implementation of Sass, written in Dart
   licenses:
@@ -507,20 +519,6 @@
     - Unspecified
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
-  srcname: dart-sass
-  binnames:
-    - dart-sass
-    - node-sass
-  visiblename: dart-sass
-  version: 1.108.1
-  origversion: 1.108.1-1
-  status: outdated
-  maintainers:
-    - emfox@debian.org
-  categories:
-    - universe/web
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
   srcname: dart-sass
   binnames:
     - sass
