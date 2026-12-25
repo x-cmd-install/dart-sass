@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 6 | 14 | 5 | 0 | 0 | 14 |
-| last60d | 2026-10-25 | 11 | 31 | 11 | 1 | 0 | 31 |
-| 90d | 2026-09-25 | 15 | 45 | 11 | 6 | 1 | 51 |
-| last180d | 2026-06-27 | 26 | 101 | 12 | 17 | 2 | 125 |
-| 360d | 2025-12-29 | 32 | 147 | 12 | 29 | 3 | 175 |
-| last720d | 2025-01-03 | 64 | 284 | 13 | 99 | 9 | 360 |
+| 30d | 2026-11-25 | 6 | 13 | 5 | 0 | 0 | 14 |
+| last60d | 2026-10-26 | 11 | 31 | 11 | 1 | 0 | 31 |
+| 90d | 2026-09-26 | 15 | 45 | 11 | 6 | 1 | 51 |
+| last180d | 2026-06-28 | 26 | 101 | 12 | 17 | 2 | 125 |
+| 360d | 2025-12-30 | 32 | 146 | 12 | 29 | 3 | 175 |
+| last720d | 2025-01-04 | 64 | 283 | 13 | 99 | 8 | 360 |
 
 ## Release assets
 
@@ -86,6 +86,19 @@ Lowest-scoring checks:
 | [dart-sass-2.3.0-windows-arm64.zip](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-windows-arm64.zip) | 4.5 MiB | `native/win/arm64` |
 | [dart-sass-2.3.0-windows-x64.zip](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-windows-x64.zip) | 4.6 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **43** distros on [repology.org](https://repology.org/project/dart-sass). **11** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.108.1` | ⚠️ outdated |
+| Debian 14 | `1.108.1` | ⚠️ outdated |
+| Arch | `2.3.0` | ✅ latest |
+| Homebrew | `2.3.0` | ✅ latest |
+| Nix unstable | `1.108.2` | ⚠️ outdated |
+| Alpine edge | `1.97.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for dart-sass lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dart-sass` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +108,4 @@ Install metadata for dart-sass lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:58:23Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:27:10Z._
