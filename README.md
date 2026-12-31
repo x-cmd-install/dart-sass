@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,255 · **Forks**: 450 · **Open issues**: 1,246 · **Contributors**: 70
+- **Stars**: 4,255 · **Forks**: 450 · **Open issues**: 1,247 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 343 · **Merged PRs**: 1497 · **Open PRs**: 17 · **Closed issues**: 1190 · **Open issues**: 56 · **Commits**: 2976
+- **Releases**: 343 · **Merged PRs**: 1497 · **Open PRs**: 17 · **Closed issues**: 1190 · **Open issues**: 57 · **Commits**: 2976
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 6 | 13 | 5 | 0 | 0 | 13 |
-| last60d | 2026-10-31 | 9 | 26 | 10 | 1 | 0 | 24 |
-| 90d | 2026-10-01 | 14 | 42 | 11 | 6 | 1 | 46 |
-| last180d | 2026-07-03 | 26 | 96 | 12 | 17 | 2 | 118 |
-| 360d | 2026-01-04 | 32 | 146 | 12 | 29 | 3 | 164 |
-| last720d | 2025-01-09 | 63 | 282 | 13 | 95 | 8 | 354 |
+| 30d | 2026-12-01 | 6 | 13 | 5 | 0 | 1 | 13 |
+| last60d | 2026-11-01 | 9 | 26 | 10 | 1 | 1 | 24 |
+| 90d | 2026-10-02 | 14 | 42 | 11 | 6 | 2 | 46 |
+| last180d | 2026-07-04 | 26 | 96 | 12 | 17 | 3 | 118 |
+| 360d | 2026-01-05 | 32 | 145 | 12 | 29 | 4 | 164 |
+| last720d | 2025-01-10 | 63 | 282 | 13 | 95 | 9 | 354 |
 
 ## Release assets
 
@@ -86,6 +86,19 @@ Lowest-scoring checks:
 | [dart-sass-2.3.0-windows-arm64.zip](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-windows-arm64.zip) | 4.5 MiB | `native/win/arm64` |
 | [dart-sass-2.3.0-windows-x64.zip](https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-windows-x64.zip) | 4.6 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **43** distros on [repology.org](https://repology.org/project/dart-sass). **12** are ✅ on the latest upstream release, **30** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.108.1` | ⚠️ outdated |
+| Debian 14 | `1.108.1` | ⚠️ outdated |
+| Arch | `2.3.0` | ✅ latest |
+| Homebrew | `2.3.0` | ✅ latest |
+| Nix unstable | `1.108.2` | ⚠️ outdated |
+| Alpine edge | `1.97.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for dart-sass lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dart-sass` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +108,4 @@ Install metadata for dart-sass lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:25:35Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:30:11Z._
